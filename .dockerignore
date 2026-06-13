@@ -1,0 +1,16 @@
+.env
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+db.sqlite3
+*.log
+*.pot
+*.mo
+dist/
+build/
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
